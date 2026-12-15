@@ -1,18 +1,23 @@
-# KiaraMod Servant Maker 1.5.2
+# Randoms-ServantMaker 1.5.5
 
 Built for KiaraMod - The Night the Grail Fills. This mod is independent of the Original TNGF by CupKnight, only meant for Kiaramod. 
 Compatible with VykosX-ManaTransfer (Optional)
+Created by @Randomness87
 
 ## Installation Guide
 
 1. Before installing, I recommend you finish any currently ongoing lives, & create a Backup of your current data. If you want to reduce to risk of any problems even more, I personally recommend creating an entire duplicate of the game specifically to run the Servant Maker on. 
 This Mod is still rough around the edges, & I do not know every bug it may have. Corruption & Data loss could be a risk, I am not sure, use with caution.
 
-2. Start 'Play with Custom Mods.cmd" (or platform equivalent), select KiaraMod. Open Mods → Install ZIP → Select KiaraMod-ServantMaker-1.5.2.zip → If you download any later versions of this in the future, make sure to disable the previous, Custom Servants will persist.
+2. Start 'Play with Custom Mods.cmd" (or platform equivalent), select KiaraMod. Open Mods → Install ZIP → Select Randoms-ServantMaker-1.5.5.zip → If you download any later versions of this in the future, make sure to disable the previous, Custom Servants will persist.
+
+3. Enable & apply the selection, the game will automatically reload. Check that the Maker header shows 1.5.5.
+
+(This ZIP contains the complete standalone mod. It needs no previous version, separate patch or build step.)
 
 ## How to use
 
-The Servant Maker will now be active, and appear in the upper middle of the screen. Selecting this button will open the Servant Maker. 
+The Servant Maker will now be active, and appear in the upper middle of the screen. Selecting this button will open the Servant Maker tab. 
 
 # + New Servant
 
@@ -35,6 +40,22 @@ N/A Provides no Homeland Boost anywhere. You may select either a specific locati
 | --- | --- | --- | --- | --- | --- | --- |
 | Value | 1 | 3 | 5 | 8 | 12 | 16 |
 
+
+## Skills 
+
+You may give your servant up to a total of 5 skills. Note that Avenger & Ruler Class servants will be auto forced the class skills they require, which do count towards this total.
+Opponents learn class skills when they identify the Servant.
+
+There are 4 Skill types
+- Standard : Basic, 1 Effect Skills such as Riding, Presence Concealment, etc. Sorted by effect.
+- Enhanced : More powerful skills & personal variants. E.g "Shukuchi" grants evasion. But "Shukuchi - Okita" adds additional power based on NP rank.
+- Unique : Skills which typically grant special actions or otherwise contain unique functionality. Still under testing, not sure how all of these function fully.
+- Custom : Custom Skills made by the player. See "Skill Creator" below.
+
+## Skill Creator
+Update 1.5.5 introduces the Custom Skill Creator Tab. Located within the Servant Maker, selecting the "Skill Creator" button switches to a separate tab within the S.M that allows for the creation of Custom Skills. These skills can then be applied to Custom Servants.
+
+Skills are saved locally in the same Browser Profile. Export skills separately to back up as needed. Importing merges same-named skills, but requires confirmation before overwriting.
 
 # Catalyst
 Purely cosmetic, just flavor text, but can help discern which servant you might end up summoning in a run. 
@@ -73,7 +94,5 @@ Save & Reload - Saves the Servant & loads them into the Servant Pool during rest
 Export - Export your current list of Custom Servants as a Json
 Import - Import Custom Servants from a Json - Make sure you trust who you get it from if its not yours.
 
-
-## Notes
-Due to the additional content needed, I have not testing Incarnating a Custom Servant, thus cannot guarantee it will work smoothly, as it will likely lack dialogue & event possibilities. Though this will be a future focus for updates.
-
+## Incarnation
+Incarnating a Custom Servant, so far, works completely fine. However there won't necessarily be anything unique, as all Incarnations overall use the same framework, so I have yet to see how to add any special incarnation events or dialogue.
